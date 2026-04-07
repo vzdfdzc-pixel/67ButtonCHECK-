@@ -1,0 +1,13 @@
+{
+	"geode": "5.5.3",
+	"gd": {
+		"win": "2.2081",
+		"mac": "2.2081",
+		"android": "2.2081"
+	},
+	"id": "skibi.mod_67mode",
+	"name": "67 Mode",
+	"version": "v1.0.0",
+	"developer": "skibi",
+	"description": "Añade un boton celeste que dice 67 MODE al menu de Geometry Dash."
+}
